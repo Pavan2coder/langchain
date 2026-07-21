@@ -2,15 +2,11 @@
 
 A small **LangChain + Streamlit** app powered by **Google Gemini** that suggests creative names for your pet based on its type and color. Also includes a bonus **Wikipedia + Math agent** built on LangChain's classic agent API.
 
----
-
 ## ✨ Features
 
 - **Pet Name Generator UI** — pick a pet type (dog, cat, cow, rabbit), enter a color, and Gemini suggests five cool names.
 - **LangChain Agent** — a ReAct agent that can search Wikipedia and do math (e.g. *"What is the average age of a dog? Multiply the age by 3."*).
 - Uses the modern LangChain runnable-pipe syntax (`prompt | llm`) plus the classic `initialize_agent` API.
-
----
 
 ## 🧱 Tech Stack
 
@@ -21,9 +17,6 @@ A small **LangChain + Streamlit** app powered by **Google Gemini** that suggests
 | Orchestration | `langchain-core`, `langchain-community`, `langchain-classic` |
 | Tools | Wikipedia, `llm-math` |
 | Config | `python-dotenv` |
-
----
-
 ## 📁 Project Structure
 
 ```
@@ -40,7 +33,7 @@ langchain/
 
 ## 🚀 Getting Started
 
-### 1. Clone the repo
+
 ```bash
 git clone https://github.com/<your-username>/<your-repo>.git
 cd <your-repo>
@@ -76,7 +69,6 @@ Google_API_KEY="your-google-api-key-here"
 ```
 Get a free key from [Google AI Studio](https://aistudio.google.com/app/apikey).
 
----
 
 ## ▶️ Running the App
 
@@ -89,9 +81,7 @@ Then open the URL shown in your terminal (usually http://localhost:8501).
 ### Run the Wikipedia + Math agent
 ```bash
 python langchain_helper.py
-```
 
----
 
 ## 🧠 How It Works
 
@@ -101,15 +91,9 @@ Builds a `PromptTemplate`, pipes it into Gemini via the LCEL `|` operator, and r
 **`langchain_agent()`**
 Loads the `wikipedia` and `llm-math` tools, wraps them in a `ZERO_SHOT_REACT_DESCRIPTION` agent, and lets Gemini reason through multi-step questions.
 
----
 
 ## 🔒 Security
 
 - **Never commit `.env`** — it's already in `.gitignore`.
 - If you accidentally push your API key, **rotate it immediately** in Google AI Studio.
 
----
-
-## 📜 License
-
-MIT — feel free to use and modify.
